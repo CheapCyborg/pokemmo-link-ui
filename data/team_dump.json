@@ -1,0 +1,552 @@
+{
+  "schema_version": 2,
+  "captured_at_ms": 1767669906525,
+  "source": {
+    "packet_class": "f.ep1",
+    "container_id": 1,
+    "container_type": "party",
+    "capacity": 0
+  },
+  "pokemon": [
+    {
+      "slot": 0,
+      "box_id": null,
+      "box_slot": null,
+      "identity": {
+        "uuid": 1849714675655688192,
+        "species_id": 168,
+        "form_id": 0,
+        "nickname": "Species 168",
+        "ot_name": "CheapCyborg",
+        "personality_value": 988315598,
+        "is_shiny": false,
+        "is_gift": false,
+        "is_alpha": true,
+        "nature": "Careful",
+        "gender": "Neutral",
+        "region_id": 2,
+        "catch_date": 1766382544,
+        "ball_id": -64,
+        "type_1": 6,
+        "type_2": 3,
+        "gender_ratio": 127,
+        "catch_rate": 0
+      },
+      "location": {
+        "container_type": "party",
+        "container_id": 1,
+        "capacity": 6
+      },
+      "progression": {
+        "level": 68,
+        "xp": 251545,
+        "friendship": 50,
+        "ability_id": 97,
+        "held_item_id": 0,
+        "held_item_name": null,
+        "held_item_display_name": null
+      },
+      "battle": {
+        "status": null,
+        "hp": 184
+      },
+      "stats": {
+        "evs": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        },
+        "ivs": {
+          "hp": 17,
+          "atk": 22,
+          "def": 22,
+          "spa": 18,
+          "spd": 31,
+          "spe": 31
+        },
+        "base": {
+          "hp": 70,
+          "atk": 90,
+          "def": 70,
+          "spa": 60,
+          "spd": 70,
+          "spe": 40
+        }
+      },
+      "moves": {
+        "moves": [
+          {
+            "move_id": 42,
+            "pp": 20
+          },
+          {
+            "move_id": 425,
+            "pp": 30
+          },
+          {
+            "move_id": 14,
+            "pp": 20
+          },
+          {
+            "move_id": 390,
+            "pp": 20
+          }
+        ]
+      },
+      "pokeapi_override": null
+    },
+    {
+      "slot": 1,
+      "box_id": null,
+      "box_slot": null,
+      "identity": {
+        "uuid": 1852100212643381248,
+        "species_id": 32,
+        "form_id": 0,
+        "nickname": "Species 32",
+        "ot_name": "CheapCyborg",
+        "personality_value": 353706778,
+        "is_shiny": false,
+        "is_gift": false,
+        "is_alpha": false,
+        "nature": "Adamant",
+        "gender": "Neutral",
+        "region_id": 1,
+        "catch_date": 1766951121,
+        "ball_id": -72,
+        "type_1": 3,
+        "type_2": 3,
+        "gender_ratio": 0,
+        "catch_rate": 0
+      },
+      "location": {
+        "container_type": "party",
+        "container_id": 1,
+        "capacity": 6
+      },
+      "progression": {
+        "level": 18,
+        "xp": 3798,
+        "friendship": 50,
+        "ability_id": 79,
+        "held_item_id": 0,
+        "held_item_name": null,
+        "held_item_display_name": null
+      },
+      "battle": {
+        "status": null,
+        "hp": 48
+      },
+      "stats": {
+        "evs": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        },
+        "ivs": {
+          "hp": 20,
+          "atk": 25,
+          "def": 30,
+          "spa": 30,
+          "spd": 16,
+          "spe": 16
+        },
+        "base": {
+          "hp": 46,
+          "atk": 57,
+          "def": 40,
+          "spa": 40,
+          "spd": 40,
+          "spe": 50
+        }
+      },
+      "moves": {
+        "moves": [
+          {
+            "move_id": 30,
+            "pp": 25
+          },
+          {
+            "move_id": 31,
+            "pp": 20
+          },
+          {
+            "move_id": 270,
+            "pp": 20
+          },
+          {
+            "move_id": 92,
+            "pp": 10
+          }
+        ]
+      },
+      "pokeapi_override": null
+    },
+    {
+      "slot": 2,
+      "box_id": null,
+      "box_slot": null,
+      "identity": {
+        "uuid": 1854950098741018624,
+        "species_id": 58,
+        "form_id": 0,
+        "nickname": "Species 58",
+        "ot_name": "CheapCyborg",
+        "personality_value": -2090802713,
+        "is_shiny": false,
+        "is_gift": false,
+        "is_alpha": false,
+        "nature": "Impish",
+        "gender": "Neutral",
+        "region_id": 0,
+        "catch_date": 1767630590,
+        "ball_id": 107,
+        "type_1": 10,
+        "type_2": 10,
+        "gender_ratio": 63,
+        "catch_rate": 0
+      },
+      "location": {
+        "container_type": "party",
+        "container_id": 1,
+        "capacity": 6
+      },
+      "progression": {
+        "level": 20,
+        "xp": 10000,
+        "friendship": 50,
+        "ability_id": 22,
+        "held_item_id": 0,
+        "held_item_name": null,
+        "held_item_display_name": null
+      },
+      "battle": {
+        "status": null,
+        "hp": 56
+      },
+      "stats": {
+        "evs": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        },
+        "ivs": {
+          "hp": 23,
+          "atk": 5,
+          "def": 30,
+          "spa": 29,
+          "spd": 1,
+          "spe": 9
+        },
+        "base": {
+          "hp": 55,
+          "atk": 70,
+          "def": 45,
+          "spa": 70,
+          "spd": 50,
+          "spe": 60
+        }
+      },
+      "moves": {
+        "moves": [
+          {
+            "move_id": 172,
+            "pp": 25
+          },
+          {
+            "move_id": 36,
+            "pp": 20
+          },
+          {
+            "move_id": 53,
+            "pp": 15
+          },
+          {
+            "move_id": 97,
+            "pp": 30
+          }
+        ]
+      },
+      "pokeapi_override": null
+    },
+    {
+      "slot": 3,
+      "box_id": null,
+      "box_slot": null,
+      "identity": {
+        "uuid": 1854945753572098048,
+        "species_id": 459,
+        "form_id": 0,
+        "nickname": "Species 459",
+        "ot_name": "CheapCyborg",
+        "personality_value": -1575994446,
+        "is_shiny": false,
+        "is_gift": false,
+        "is_alpha": false,
+        "nature": "Hardy",
+        "gender": "Neutral",
+        "region_id": 1,
+        "catch_date": 1767629533,
+        "ball_id": -4,
+        "type_1": 12,
+        "type_2": 15,
+        "gender_ratio": 127,
+        "catch_rate": 0
+      },
+      "location": {
+        "container_type": "party",
+        "container_id": 1,
+        "capacity": 6
+      },
+      "progression": {
+        "level": 22,
+        "xp": 13310,
+        "friendship": 50,
+        "ability_id": 0,
+        "held_item_id": 0,
+        "held_item_name": null,
+        "held_item_display_name": null
+      },
+      "battle": {
+        "status": null,
+        "hp": 60
+      },
+      "stats": {
+        "evs": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        },
+        "ivs": {
+          "hp": 8,
+          "atk": 21,
+          "def": 23,
+          "spa": 27,
+          "spd": 21,
+          "spe": 11
+        },
+        "base": {
+          "hp": 60,
+          "atk": 62,
+          "def": 50,
+          "spa": 62,
+          "spd": 60,
+          "spe": 40
+        }
+      },
+      "moves": {
+        "moves": [
+          {
+            "move_id": 320,
+            "pp": 15
+          },
+          {
+            "move_id": 420,
+            "pp": 30
+          },
+          {
+            "move_id": 556,
+            "pp": 10
+          },
+          {
+            "move_id": 75,
+            "pp": 25
+          }
+        ]
+      },
+      "pokeapi_override": null
+    },
+    {
+      "slot": 4,
+      "box_id": null,
+      "box_slot": null,
+      "identity": {
+        "uuid": 1851854688237436928,
+        "species_id": 100,
+        "form_id": 0,
+        "nickname": "Species 100",
+        "ot_name": "CheapCyborg",
+        "personality_value": 1348259117,
+        "is_shiny": false,
+        "is_gift": false,
+        "is_alpha": false,
+        "nature": "Quiet",
+        "gender": "Neutral",
+        "region_id": 2,
+        "catch_date": 1766892587,
+        "ball_id": 109,
+        "type_1": 13,
+        "type_2": 13,
+        "gender_ratio": 255,
+        "catch_rate": 0
+      },
+      "location": {
+        "container_type": "party",
+        "container_id": 1,
+        "capacity": 6
+      },
+      "progression": {
+        "level": 15,
+        "xp": 3375,
+        "friendship": 50,
+        "ability_id": 106,
+        "held_item_id": 0,
+        "held_item_name": null,
+        "held_item_display_name": null
+      },
+      "battle": {
+        "status": null,
+        "hp": 40
+      },
+      "stats": {
+        "evs": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        },
+        "ivs": {
+          "hp": 26,
+          "atk": 4,
+          "def": 6,
+          "spa": 31,
+          "spd": 11,
+          "spe": 12
+        },
+        "base": {
+          "hp": 40,
+          "atk": 30,
+          "def": 50,
+          "spa": 55,
+          "spd": 55,
+          "spe": 100
+        }
+      },
+      "moves": {
+        "moves": [
+          {
+            "move_id": 209,
+            "pp": 20
+          },
+          {
+            "move_id": 205,
+            "pp": 20
+          },
+          {
+            "move_id": 103,
+            "pp": 40
+          },
+          {
+            "move_id": 129,
+            "pp": 20
+          }
+        ]
+      },
+      "pokeapi_override": null
+    },
+    {
+      "slot": 5,
+      "box_id": null,
+      "box_slot": null,
+      "identity": {
+        "uuid": 1854679865648267264,
+        "species_id": 190,
+        "form_id": 0,
+        "nickname": "Species 190",
+        "ot_name": "CheapCyborg",
+        "personality_value": -1844633533,
+        "is_shiny": false,
+        "is_gift": false,
+        "is_alpha": false,
+        "nature": "Jolly",
+        "gender": "Neutral",
+        "region_id": 0,
+        "catch_date": 1767566205,
+        "ball_id": -65,
+        "type_1": 0,
+        "type_2": 0,
+        "gender_ratio": 127,
+        "catch_rate": 0
+      },
+      "location": {
+        "container_type": "party",
+        "container_id": 1,
+        "capacity": 6
+      },
+      "progression": {
+        "level": 42,
+        "xp": 59270,
+        "friendship": 50,
+        "ability_id": 50,
+        "held_item_id": 0,
+        "held_item_name": null,
+        "held_item_display_name": null
+      },
+      "battle": {
+        "status": null,
+        "hp": 101
+      },
+      "stats": {
+        "evs": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        },
+        "ivs": {
+          "hp": 7,
+          "atk": 0,
+          "def": 15,
+          "spa": 22,
+          "spd": 23,
+          "spe": 24
+        },
+        "base": {
+          "hp": 55,
+          "atk": 70,
+          "def": 55,
+          "spa": 40,
+          "spd": 55,
+          "spe": 85
+        }
+      },
+      "moves": {
+        "moves": [
+          {
+            "move_id": 458,
+            "pp": 10
+          },
+          {
+            "move_id": 231,
+            "pp": 15
+          },
+          {
+            "move_id": 374,
+            "pp": 10
+          },
+          {
+            "move_id": 417,
+            "pp": 20
+          }
+        ]
+      },
+      "pokeapi_override": null
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@layer theme, base, clerk, components, utilities; /* Ensure Clerk is compatible with Tailwind CSS v4 */
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Pokemon Types */
+  --color-type-fire: #f08030;
+  --color-type-water: #6890f0;
+  --color-type-grass: #78c850;
+  --color-type-electric: #f8d030;
+  --color-type-ice: #98d8d8;
+  --color-type-fighting: #c03028;
+  --color-type-poison: #a040a0;
+  --color-type-ground: #e0c068;
+  --color-type-flying: #a890f0;
+  --color-type-psychic: #f85888;
+  --color-type-bug: #a8b820;
+  --color-type-rock: #b8a038;
+  --color-type-ghost: #705898;
+  --color-type-dragon: #7038f8;
+  --color-type-dark: #705848;
+  --color-type-steel: #b8b8d0;
+  --color-type-fairy: #ee99ac;
+  --color-type-normal: #a8a878;
+
+  /* Pokemon Status */
+  --color-status-healthy: #78c850;
+  --color-status-poisoned: #a040a0;
+  --color-status-burned: #f08030;
+  --color-status-frozen: #98d8d8;
+  --color-status-paralyzed: #f8d030;
+  --color-status-asleep: #a890f0;
+
+  /* Pokemon Stats */
+  --color-stat-hp: var(--color-green-500);
+  --color-stat-atk: var(--color-red-500);
+  --color-stat-def: var(--color-orange-500);
+  --color-stat-spa: var(--color-blue-500);
+  --color-stat-spd: var(--color-purple-500);
+  --color-stat-spe: var(--color-pink-500);
+
+  /* Rarity */
+  --color-rarity-shiny: var(--color-yellow-500);
+  --color-rarity-alpha: var(--color-red-600);
+
+  /* Progress Bars */
+  --color-progress-xp: var(--progress-xp);
+
+  /* Gender Colors */
+  --color-gender-male: var(--gender-male);
+  --color-gender-female: var(--gender-female);
+  --color-gender-genderless: var(--gender-genderless);
+
+  /* Special Indicators */
+  --drop-shadow-shiny: var(--shadow-shiny);
+  --drop-shadow-alpha: var(--shadow-alpha);
+
+  /* Typography Scale */
+  --text-stat-label: 10px;
+  --text-stat-value: 12px;
+  --text-stat-meta: 9px;
+  --text-badge-text: 11px;
+  --text-tiny-label: 8px;
+
+  /* Z-Index */
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-fixed: 30;
+  --z-overlay: 40;
+  --z-modal: 50;
+
+  /* Transitions */
+  --duration-fast: 200ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+
+  /* Nature Colors */
+  --color-nature-boost: var(--nature-boost);
+  --color-nature-reduce: var(--nature-reduce);
+  --color-nature-neutral: var(--nature-neutral);
+}
+
+:root {
+  --progress-xp: var(--color-blue-500);
+
+  /* Gender Colors (Light) */
+  --gender-male: var(--color-blue-500);
+  --gender-female: var(--color-pink-500);
+  --gender-genderless: var(--color-gray-500);
+
+  /* Special Indicators (Light) */
+  --shadow-shiny: 0 0 8px rgba(234, 179, 8, 0.6);
+  --shadow-alpha: 0 0 8px rgba(239, 68, 68, 0.6);
+
+  /* Item Colors (Light) */
+  --item-held: var(--color-green-500);
+  --item-hidden: var(--color-yellow-500);
+
+  /* Nature Label Colors (Light) */
+  --nature-boost: var(--color-red-600);
+  --nature-reduce: var(--color-blue-600);
+  --nature-neutral: var(--color-slate-500);
+
+  /* Badge Colors (Light) */
+  --badge-info-border: var(--color-blue-200);
+  --badge-info-bg: var(--color-blue-100);
+  --badge-info-text: var(--color-blue-700);
+
+  --badge-success-border: var(--color-green-200);
+  --badge-success-bg: var(--color-green-100);
+  --badge-success-text: var(--color-green-700);
+
+  --badge-warning-border: var(--color-amber-200);
+  --badge-warning-bg: var(--color-amber-100);
+  --badge-warning-text: var(--color-amber-700);
+
+  --badge-error-border: var(--color-red-200);
+  --badge-error-bg: var(--color-red-100);
+  --badge-error-text: var(--color-red-700);
+
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.141 0.005 285.823);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.141 0.005 285.823);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.141 0.005 285.823);
+  --primary: oklch(0.21 0.006 285.885);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.967 0.001 286.375);
+  --secondary-foreground: oklch(0.21 0.006 285.885);
+  --muted: oklch(0.967 0.001 286.375);
+  --muted-foreground: oklch(0.552 0.016 285.938);
+  --accent: oklch(0.967 0.001 286.375);
+  --accent-foreground: oklch(0.21 0.006 285.885);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.92 0.004 286.32);
+  --input: oklch(0.92 0.004 286.32);
+  --ring: oklch(0.705 0.015 286.067);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.141 0.005 285.823);
+  --sidebar-primary: oklch(0.21 0.006 285.885);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.967 0.001 286.375);
+  --sidebar-accent-foreground: oklch(0.21 0.006 285.885);
+  --sidebar-border: oklch(0.92 0.004 286.32);
+  --sidebar-ring: oklch(0.705 0.015 286.067);
+}
+
+.dark {
+  --background: oklch(0.141 0.005 285.823);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.21 0.006 285.885);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.21 0.006 285.885);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.92 0.004 286.32);
+  --primary-foreground: oklch(0.21 0.006 285.885);
+  --secondary: oklch(0.274 0.006 286.033);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.274 0.006 286.033);
+  --muted-foreground: oklch(0.705 0.015 286.067);
+  --accent: oklch(0.274 0.006 286.033);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.552 0.016 285.938);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.21 0.006 285.885);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.274 0.006 286.033);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.552 0.016 285.938);
+  --progress-xp: var(--color-blue-400);
+
+  /* Gender Colors (Dark) */
+  --gender-male: var(--color-blue-400);
+  --gender-female: var(--color-pink-400);
+  --gender-genderless: var(--color-gray-400);
+
+  /* Special Indicators (Dark) */
+  --shadow-shiny: 0 0 10px rgba(250, 204, 21, 0.7);
+  --shadow-alpha: 0 0 10px rgba(248, 113, 113, 0.7);
+
+  /* Item Colors (Dark) */
+  --item-held: var(--color-green-400);
+  --item-hidden: var(--color-yellow-400);
+
+  /* Nature Label Colors (Dark) */
+  --nature-boost: var(--color-red-400);
+  --nature-reduce: var(--color-blue-400);
+  --nature-neutral: var(--color-slate-400);
+
+  /* Badge Colors (Dark) */
+  --badge-info-border: var(--color-blue-800);
+  --badge-info-bg: rgba(30, 58, 138, 0.4);
+  --badge-info-text: var(--color-blue-400);
+
+  --badge-success-border: var(--color-green-800);
+  --badge-success-bg: rgba(20, 83, 45, 0.4);
+  --badge-success-text: var(--color-green-400);
+
+  --badge-warning-border: var(--color-amber-800);
+  --badge-warning-bg: rgba(120, 53, 15, 0.4);
+  --badge-warning-text: var(--color-amber-400);
+
+  --badge-error-border: var(--color-red-800);
+  --badge-error-bg: rgba(127, 29, 29, 0.4);
+  --badge-error-text: var(--color-red-400);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  main {
+    @apply min-h-screen;
+  }
+}

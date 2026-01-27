@@ -1,0 +1,254 @@
+[2026-01-05 21:53:36.040] [INFO ] [Snooper     ] Logger initialized (level: INFO, file: D:\Projects\pokemmo-link\apps\agent\output\snooper.log)
+[2026-01-05 21:53:36.059] [INFO ] [Snooper     ] ============================================================
+[2026-01-05 21:53:36.060] [INFO ] [Snooper     ] PokeMMO Link Snooper v1.0
+[2026-01-05 21:53:36.060] [INFO ] [Snooper     ] ============================================================
+[2026-01-05 21:53:36.060] [INFO ] [Snooper     ] Configuration loaded
+[2026-01-05 21:53:36.060] [INFO ] [Snooper     ]   Log Level: INFO
+[2026-01-05 21:53:36.061] [INFO ] [Snooper     ]   Next.js URL: http://localhost:3000
+[2026-01-05 21:53:36.061] [INFO ] [Snooper     ]   Output Directory: D:\Projects\pokemmo-link\apps\agent\output
+[2026-01-05 21:53:36.063] [INFO ] [Snooper     ]   Discovery Mode: true
+[2026-01-05 21:53:36.063] [INFO ] [Snooper     ] ============================================================
+[2026-01-05 21:53:36.146] [INFO ] [Discovery   ] Discovery log initialized: D:\Projects\pokemmo-link\apps\agent\output\packet-discovery.log
+[2026-01-05 21:53:36.147] [INFO ] [Registry    ] Registered handler: PacketDiscovery for *
+[2026-01-05 21:53:36.147] [INFO ] [Snooper     ] Discovery mode enabled - logging all packets to packet-discovery.log
+[2026-01-05 21:53:36.148] [INFO ] [Snooper     ] Registered 1 packet handlers
+[2026-01-05 21:53:36.148] [INFO ] [Snooper     ] ============================================================
+[2026-01-05 21:53:36.148] [INFO ] [Snooper     ] Installing ByteBuddy hooks for ALL packets with Ut0 method...
+[2026-01-05 21:53:36.640] [INFO ] [Snooper     ] Hooks installed successfully - intercepting ALL classes with Ut0
+[2026-01-05 21:53:49.727] [INFO ] [Packet      ] Processing FQ0: hb=1, Capacity=6, Type=party, Count=1
+[2026-01-05 21:53:49.837] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:49.865] [INFO ] [FileIO      ] Wrote PC Boxes (35 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:49.918] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:49.939] [INFO ] [FileIO      ] Wrote PC Boxes (70 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:49.987] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.004] [INFO ] [FileIO      ] Wrote PC Boxes (105 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.043] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.067] [INFO ] [FileIO      ] Wrote PC Boxes (140 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.103] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.119] [INFO ] [FileIO      ] Wrote PC Boxes (175 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.149] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.170] [INFO ] [FileIO      ] Wrote PC Boxes (210 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.195] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.213] [INFO ] [FileIO      ] Wrote PC Boxes (245 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.237] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.257] [INFO ] [FileIO      ] Wrote PC Boxes (280 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.288] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.306] [INFO ] [FileIO      ] Wrote PC Boxes (315 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.326] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.344] [INFO ] [FileIO      ] Wrote PC Boxes (350 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.366] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.385] [INFO ] [FileIO      ] Wrote PC Boxes (385 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.405] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.423] [INFO ] [FileIO      ] Wrote PC Boxes (420 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.443] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.461] [INFO ] [FileIO      ] Wrote PC Boxes (455 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.488] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.509] [INFO ] [FileIO      ] Wrote PC Boxes (490 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.528] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.552] [INFO ] [FileIO      ] Wrote PC Boxes (525 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.571] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.594] [INFO ] [FileIO      ] Wrote PC Boxes (560 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.614] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.632] [INFO ] [FileIO      ] Wrote PC Boxes (595 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.651] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 21:53:50.671] [INFO ] [FileIO      ] Wrote PC Boxes (630 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.682] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=5
+[2026-01-05 21:53:50.692] [INFO ] [FileIO      ] Wrote PC Boxes (635 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.707] [INFO ] [Packet      ] Processing FQ0: hb=10, Capacity=60, Type=pc_boxes, Count=14
+[2026-01-05 21:53:50.722] [INFO ] [FileIO      ] Wrote PC Boxes (635 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.731] [INFO ] [Packet      ] Processing FQ0: hb=11, Capacity=60, Type=pc_boxes, Count=0
+[2026-01-05 21:53:50.741] [INFO ] [FileIO      ] Wrote PC Boxes (635 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 21:53:50.752] [INFO ] [Packet      ] Processing FQ0: hb=3, Capacity=26, Type=daycare, Count=1
+[2026-01-05 21:53:50.767] [INFO ] [Packet      ] Processing FQ0: hb=13, Capacity=15, Type=egg_incubator, Count=0
+[2026-01-05 21:53:50.777] [INFO ] [Packet      ] Processing FQ0: hb=14, Capacity=1, Type=egg_incubator, Count=1
+[2026-01-05 21:53:50.782] [INFO ] [FileIO      ] Wrote Egg Incubator (1 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\egg_incubator_dump.json
+[2026-01-05 21:53:51.250] [INFO ] [Discovery   ] Logged 100 packets (42 unique types)
+[2026-01-05 21:54:12.435] [INFO ] [Discovery   ] Logged 200 packets (46 unique types)
+[2026-01-05 21:54:41.663] [INFO ] [Discovery   ] Logged 300 packets (48 unique types)
+[2026-01-05 21:54:59.663] [INFO ] [Discovery   ] Logged 400 packets (48 unique types)
+[2026-01-05 21:55:23.849] [INFO ] [Discovery   ] Logged 500 packets (48 unique types)
+[2026-01-05 21:55:48.237] [INFO ] [Discovery   ] Logged 600 packets (49 unique types)
+[2026-01-05 21:56:09.649] [INFO ] [Discovery   ] Logged 700 packets (50 unique types)
+[2026-01-05 21:56:30.632] [INFO ] [Discovery   ] Logged 800 packets (50 unique types)
+[2026-01-05 21:56:43.950] [INFO ] [Discovery   ] Logged 900 packets (52 unique types)
+[2026-01-05 21:56:54.664] [INFO ] [Discovery   ] Logged 1000 packets (52 unique types)
+[2026-01-05 21:57:07.987] [INFO ] [Discovery   ] Logged 1100 packets (52 unique types)
+[2026-01-05 21:57:40.831] [INFO ] [Discovery   ] Logged 1200 packets (52 unique types)
+[2026-01-05 21:58:02.129] [INFO ] [Discovery   ] Logged 1300 packets (52 unique types)
+[2026-01-05 21:58:27.904] [INFO ] [Discovery   ] Logged 1400 packets (52 unique types)
+[2026-01-05 21:58:50.229] [INFO ] [Discovery   ] Logged 1500 packets (52 unique types)
+[2026-01-05 21:59:13.884] [INFO ] [Discovery   ] Logged 1600 packets (52 unique types)
+[2026-01-05 21:59:29.055] [INFO ] [Discovery   ] Logged 1700 packets (52 unique types)
+[2026-01-05 21:59:45.798] [INFO ] [Discovery   ] Logged 1800 packets (52 unique types)
+[2026-01-05 21:59:58.426] [INFO ] [Discovery   ] Logged 1900 packets (52 unique types)
+[2026-01-05 22:00:13.168] [INFO ] [Discovery   ] Logged 2000 packets (52 unique types)
+[2026-01-05 22:00:27.740] [INFO ] [Discovery   ] Logged 2100 packets (52 unique types)
+[2026-01-05 22:00:40.413] [INFO ] [Discovery   ] Logged 2200 packets (52 unique types)
+[2026-01-05 22:01:02.415] [INFO ] [Discovery   ] Logged 2300 packets (54 unique types)
+[2026-01-05 22:01:18.792] [INFO ] [Discovery   ] Logged 2400 packets (55 unique types)
+[2026-01-05 22:01:40.967] [INFO ] [Discovery   ] Logged 2500 packets (56 unique types)
+[2026-01-05 22:01:56.324] [INFO ] [Discovery   ] Logged 2600 packets (56 unique types)
+[2026-01-05 22:02:10.210] [INFO ] [Discovery   ] Logged 2700 packets (58 unique types)
+[2026-01-05 22:02:25.551] [INFO ] [Discovery   ] Logged 2800 packets (58 unique types)
+[2026-01-05 22:02:48.309] [INFO ] [Discovery   ] Logged 2900 packets (58 unique types)
+[2026-01-05 22:03:11.808] [INFO ] [Discovery   ] Logged 3000 packets (58 unique types)
+[2026-01-05 22:03:33.037] [INFO ] [Discovery   ] Logged 3100 packets (58 unique types)
+[2026-01-05 22:04:05.143] [INFO ] [Discovery   ] Logged 3200 packets (58 unique types)
+[2026-01-05 22:04:27.093] [INFO ] [Discovery   ] Logged 3300 packets (58 unique types)
+[2026-01-05 22:04:41.663] [INFO ] [Discovery   ] Logged 3400 packets (58 unique types)
+[2026-01-05 22:05:01.893] [INFO ] [Discovery   ] Logged 3500 packets (58 unique types)
+[2026-01-05 22:05:28.906] [INFO ] [Discovery   ] Logged 3600 packets (58 unique types)
+[2026-01-05 22:05:55.008] [INFO ] [Discovery   ] Logged 3700 packets (58 unique types)
+[2026-01-05 22:06:17.168] [INFO ] [Discovery   ] Logged 3800 packets (58 unique types)
+[2026-01-05 22:06:36.512] [INFO ] [Discovery   ] Logged 3900 packets (58 unique types)
+[2026-01-05 22:07:01.366] [INFO ] [Discovery   ] Logged 4000 packets (58 unique types)
+[2026-01-05 22:07:17.182] [INFO ] [Discovery   ] Logged 4100 packets (58 unique types)
+[2026-01-05 22:07:39.366] [INFO ] [Discovery   ] Logged 4200 packets (58 unique types)
+[2026-01-05 22:08:22.939] [INFO ] [Discovery   ] Logged 4300 packets (58 unique types)
+[2026-01-05 22:08:34.439] [INFO ] [Discovery   ] Logged 4400 packets (58 unique types)
+[2026-01-05 22:08:53.554] [INFO ] [Discovery   ] Logged 4500 packets (58 unique types)
+[2026-01-05 22:09:27.156] [INFO ] [Discovery   ] Logged 4600 packets (58 unique types)
+[2026-01-05 22:09:49.558] [INFO ] [Discovery   ] Logged 4700 packets (58 unique types)
+[2026-01-05 22:10:11.815] [INFO ] [Discovery   ] Logged 4800 packets (58 unique types)
+[2026-01-05 22:10:23.556] [INFO ] [Discovery   ] Logged 4900 packets (58 unique types)
+[2026-01-05 22:10:34.199] [INFO ] [Discovery   ] Logged 5000 packets (58 unique types)
+[2026-01-05 22:10:50.940] [INFO ] [Discovery   ] Logged 5100 packets (58 unique types)
+[2026-01-05 22:11:09.472] [INFO ] [Discovery   ] Logged 5200 packets (58 unique types)
+[2026-01-05 22:11:32.355] [INFO ] [Discovery   ] Logged 5300 packets (58 unique types)
+[2026-01-05 22:11:45.283] [INFO ] [Discovery   ] Logged 5400 packets (58 unique types)
+[2026-01-05 22:11:59.611] [INFO ] [Discovery   ] Logged 5500 packets (58 unique types)
+[2026-01-05 22:12:13.940] [INFO ] [Discovery   ] Logged 5600 packets (58 unique types)
+[2026-01-05 22:12:28.312] [INFO ] [Discovery   ] Logged 5700 packets (58 unique types)
+[2026-01-05 22:12:46.299] [INFO ] [Discovery   ] Logged 5800 packets (58 unique types)
+[2026-01-05 22:13:06.442] [INFO ] [Discovery   ] Logged 5900 packets (58 unique types)
+[2026-01-05 22:13:35.083] [INFO ] [Discovery   ] Logged 6000 packets (58 unique types)
+[2026-01-05 22:13:52.498] [INFO ] [Discovery   ] Logged 6100 packets (58 unique types)
+[2026-01-05 22:14:12.098] [INFO ] [Discovery   ] Logged 6200 packets (58 unique types)
+[2026-01-05 22:14:23.628] [INFO ] [Discovery   ] Logged 6300 packets (58 unique types)
+[2026-01-05 22:14:41.942] [INFO ] [Discovery   ] Logged 6400 packets (58 unique types)
+[2026-01-05 22:15:03.256] [INFO ] [Discovery   ] Logged 6500 packets (58 unique types)
+[2026-01-05 22:15:15.513] [INFO ] [Discovery   ] Logged 6600 packets (58 unique types)
+[2026-01-05 22:15:34.698] [INFO ] [Discovery   ] Logged 6700 packets (58 unique types)
+[2026-01-05 22:15:48.455] [INFO ] [Discovery   ] Logged 6800 packets (58 unique types)
+[2026-01-05 22:16:11.040] [INFO ] [Discovery   ] Logged 6900 packets (58 unique types)
+[2026-01-05 22:16:27.999] [INFO ] [Discovery   ] Logged 7000 packets (58 unique types)
+[2026-01-05 22:16:47.199] [INFO ] [Discovery   ] Logged 7100 packets (58 unique types)
+[2026-01-05 22:17:04.194] [INFO ] [Discovery   ] Logged 7200 packets (58 unique types)
+[2026-01-05 22:17:21.592] [INFO ] [Discovery   ] Logged 7300 packets (58 unique types)
+[2026-01-05 22:17:38.107] [INFO ] [Discovery   ] Logged 7400 packets (58 unique types)
+[2026-01-05 22:18:00.751] [INFO ] [Discovery   ] Logged 7500 packets (58 unique types)
+[2026-01-05 22:18:14.214] [INFO ] [Discovery   ] Logged 7600 packets (58 unique types)
+[2026-01-05 22:18:28.985] [INFO ] [Discovery   ] Logged 7700 packets (58 unique types)
+[2026-01-05 22:18:51.441] [INFO ] [Discovery   ] Logged 7800 packets (58 unique types)
+[2026-01-05 22:19:14.829] [INFO ] [Discovery   ] Logged 7900 packets (58 unique types)
+[2026-01-05 22:19:36.466] [INFO ] [Discovery   ] Logged 8000 packets (58 unique types)
+[2026-01-05 22:19:58.182] [INFO ] [Discovery   ] Logged 8100 packets (58 unique types)
+[2026-01-05 22:20:11.768] [INFO ] [Discovery   ] Logged 8200 packets (58 unique types)
+[2026-01-05 22:20:25.732] [INFO ] [Discovery   ] Logged 8300 packets (58 unique types)
+[2026-01-05 22:20:41.918] [INFO ] [Discovery   ] Logged 8400 packets (58 unique types)
+[2026-01-05 22:20:51.373] [INFO ] [Discovery   ] Logged 8500 packets (58 unique types)
+[2026-01-05 22:21:18.869] [INFO ] [Discovery   ] Logged 8600 packets (58 unique types)
+[2026-01-05 22:21:40.242] [INFO ] [Discovery   ] Logged 8700 packets (58 unique types)
+[2026-01-05 22:21:56.228] [INFO ] [Discovery   ] Logged 8800 packets (58 unique types)
+[2026-01-05 22:22:18.283] [INFO ] [Discovery   ] Logged 8900 packets (58 unique types)
+[2026-01-05 22:22:32.246] [INFO ] [Discovery   ] Logged 9000 packets (58 unique types)
+[2026-01-05 22:22:41.203] [INFO ] [Discovery   ] Logged 9100 packets (58 unique types)
+[2026-01-05 22:23:10.489] [INFO ] [Discovery   ] Logged 9200 packets (58 unique types)
+[2026-01-05 22:23:20.205] [INFO ] [Discovery   ] Logged 9300 packets (58 unique types)
+[2026-01-05 22:23:41.233] [INFO ] [Discovery   ] Logged 9400 packets (58 unique types)
+[2026-01-05 22:23:57.319] [INFO ] [Discovery   ] Logged 9500 packets (58 unique types)
+[2026-01-05 22:24:10.878] [INFO ] [Discovery   ] Logged 9600 packets (58 unique types)
+[2026-01-05 22:24:22.821] [INFO ] [Discovery   ] Logged 9700 packets (58 unique types)
+[2026-01-05 22:24:38.577] [INFO ] [Discovery   ] Logged 9800 packets (58 unique types)
+[2026-01-05 22:24:46.635] [INFO ] [Discovery   ] Logged 9900 packets (58 unique types)
+[2026-01-05 22:25:05.788] [INFO ] [Discovery   ] Logged 10000 packets (58 unique types)
+[2026-01-05 22:25:06.523] [INFO ] [Packet      ] Processing FQ0: hb=1, Capacity=6, Type=party, Count=6
+[2026-01-05 22:25:06.537] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.546] [INFO ] [FileIO      ] Wrote PC Boxes (35 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.556] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.564] [INFO ] [FileIO      ] Wrote PC Boxes (70 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.574] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.584] [INFO ] [FileIO      ] Wrote PC Boxes (105 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.593] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.601] [INFO ] [FileIO      ] Wrote PC Boxes (140 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.619] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.629] [INFO ] [FileIO      ] Wrote PC Boxes (175 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.665] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.676] [INFO ] [FileIO      ] Wrote PC Boxes (210 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.688] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.698] [INFO ] [FileIO      ] Wrote PC Boxes (245 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.709] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.721] [INFO ] [FileIO      ] Wrote PC Boxes (280 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.732] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.743] [INFO ] [FileIO      ] Wrote PC Boxes (315 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.754] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.765] [INFO ] [FileIO      ] Wrote PC Boxes (350 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.778] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.788] [INFO ] [FileIO      ] Wrote PC Boxes (385 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.799] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.809] [INFO ] [FileIO      ] Wrote PC Boxes (420 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.819] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.833] [INFO ] [FileIO      ] Wrote PC Boxes (455 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.843] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.855] [INFO ] [FileIO      ] Wrote PC Boxes (490 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.865] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.878] [INFO ] [FileIO      ] Wrote PC Boxes (525 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.890] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.904] [INFO ] [FileIO      ] Wrote PC Boxes (560 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.917] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=35
+[2026-01-05 22:25:06.932] [INFO ] [FileIO      ] Wrote PC Boxes (595 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.941] [INFO ] [Packet      ] Processing FQ0: hb=0, Capacity=660, Type=pc_boxes, Count=34
+[2026-01-05 22:25:06.955] [INFO ] [FileIO      ] Wrote PC Boxes (629 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.964] [INFO ] [Packet      ] Processing FQ0: hb=10, Capacity=60, Type=pc_boxes, Count=14
+[2026-01-05 22:25:06.973] [INFO ] [FileIO      ] Wrote PC Boxes (629 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.977] [INFO ] [Packet      ] Processing FQ0: hb=11, Capacity=60, Type=pc_boxes, Count=0
+[2026-01-05 22:25:06.983] [INFO ] [FileIO      ] Wrote PC Boxes (629 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\dump-pc_boxes.json
+[2026-01-05 22:25:06.988] [INFO ] [Packet      ] Processing FQ0: hb=3, Capacity=26, Type=daycare, Count=1
+[2026-01-05 22:25:06.996] [INFO ] [Packet      ] Processing FQ0: hb=13, Capacity=15, Type=egg_incubator, Count=0
+[2026-01-05 22:25:07.005] [INFO ] [Packet      ] Processing FQ0: hb=14, Capacity=1, Type=egg_incubator, Count=1
+[2026-01-05 22:25:07.005] [INFO ] [FileIO      ] Wrote Egg Incubator (1 pokemon) to D:\Projects\pokemmo-link\apps\agent\output\egg_incubator_dump.json
+[2026-01-05 22:25:07.137] [INFO ] [Discovery   ] Logged 10100 packets (58 unique types)
+[2026-01-05 22:25:08.610] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.634] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.653] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.676] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.702] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.727] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.758] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.783] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.815] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.848] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.933] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.956] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:08.980] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.006] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.033] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.060] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.083] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.111] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.139] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.164] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.189] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.202] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:09.212] [WARN ] [API         ] Next.js returned HTTP 400
+[2026-01-05 22:25:26.618] [INFO ] [Discovery   ] Logged 10200 packets (58 unique types)
+[2026-01-05 22:25:48.634] [INFO ] [Discovery   ] Logged 10300 packets (58 unique types)
+[2026-01-05 22:26:13.646] [INFO ] [Discovery   ] Logged 10400 packets (58 unique types)
+[2026-01-05 22:26:47.763] [INFO ] [Discovery   ] Logged 10500 packets (58 unique types)
+[2026-01-05 22:27:05.420] [INFO ] [Discovery   ] Logged 10600 packets (58 unique types)
+[2026-01-05 22:27:37.141] [INFO ] [Discovery   ] Logged 10700 packets (58 unique types)
+[2026-01-05 22:27:55.099] [INFO ] [Discovery   ] Logged 10800 packets (58 unique types)
+[2026-01-05 22:28:19.198] [INFO ] [Discovery   ] Logged 10900 packets (58 unique types)
+[2026-01-05 22:28:38.341] [INFO ] [Discovery   ] Logged 11000 packets (58 unique types)
+[2026-01-05 22:29:08.499] [INFO ] [Discovery   ] Logged 11100 packets (58 unique types)
+[2026-01-05 22:29:45.021] [INFO ] [Discovery   ] Logged 11200 packets (58 unique types)
+[2026-01-05 22:30:03.761] [INFO ] [Discovery   ] Logged 11300 packets (58 unique types)
+[2026-01-05 22:30:49.142] [INFO ] [Discovery   ] Logged 11400 packets (58 unique types)
+[2026-01-05 22:31:20.500] [INFO ] [Discovery   ] Logged 11500 packets (58 unique types)
+[2026-01-05 22:31:42.901] [INFO ] [Discovery   ] Logged 11600 packets (58 unique types)
+[2026-01-05 22:32:06.506] [INFO ] [Discovery   ] Logged 11700 packets (58 unique types)
+[2026-01-05 22:32:40.862] [INFO ] [Discovery   ] Logged 11800 packets (59 unique types)
+[2026-01-05 22:33:16.785] [INFO ] [Discovery   ] Logged 11900 packets (59 unique types)
+[2026-01-05 22:33:49.427] [INFO ] [Discovery   ] Logged 12000 packets (59 unique types)
+[2026-01-05 22:34:06.671] [INFO ] [Discovery   ] Logged 12100 packets (59 unique types)
+[2026-01-05 22:34:37.571] [INFO ] [Discovery   ] Logged 12200 packets (59 unique types)

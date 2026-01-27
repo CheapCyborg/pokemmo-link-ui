@@ -1,0 +1,351 @@
+{
+  "packet_level": {
+    "packet_ws": {
+      "__class__": "f.lr",
+      "bh1": 14,
+      "V50": 1,
+      "cT0": true,
+      "Fk0": false,
+      "Ht": false,
+      "AM1": false,
+      "Ru1": 14
+    },
+    "packet_Tk1": true,
+    "packet_wZ": false,
+    "packet_eV": [
+      {
+        "__class__": "f.MZ0",
+        "la1": "f.Cs1",
+        "Fi1": "f.tm0",
+        "li1": "f.cOM5",
+        "au0": "f.cOM5",
+        "Jr": 0
+      }
+    ]
+  },
+  "slot_0": {
+    "wrapper_level": {
+      "wrapper_la1": {
+        "__class__": "f.Cs1",
+        "od1": "f.aUX",
+        "W6": "f.uf1",
+        "NL1": "f.aUX",
+        "eZ": "f.lr",
+        "Cf": 0,
+        "zE": 636,
+        "n81": 934187099,
+        "Oa": "f.aUX",
+        "Aq1": "CheapCyborg",
+        "Mf1": "",
+        "FL": 3,
+        "k11": 0,
+        "vA": 60,
+        "di": 145,
+        "N3": 0,
+        "Uy1": -1,
+        "qx1": 273681,
+        "m10": 0,
+        "sG0": 70,
+        "u00": [
+          405,
+          36,
+          133,
+          38
+        ],
+        "ir1": [
+          10,
+          20,
+          20,
+          15
+        ],
+        "R11": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "Q0": 0,
+        "Dr": 0,
+        "s61": 0,
+        "LPT8": 0,
+        "YH": 0,
+        "TH": 30,
+        "vN1": -1,
+        "sg0": 2,
+        "qV0": -1,
+        "C40": 3,
+        "uh": 0,
+        "gW0": 519552495,
+        "qS1": 0,
+        "br0": 2097152,
+        "N": 0,
+        "cd0": 1650228119,
+        "kb0": 0,
+        "rG": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pE0": "f.Jo0",
+        "r20": "[Lf.Jo0;",
+        "ZG0": "f.L9",
+        "Ez0": "f.jO1",
+        "BN0": "f.aUX"
+      },
+      "wrapper_Fi1": {
+        "__class__": "f.tm0",
+        "CoM1": "f.MZ0"
+      },
+      "wrapper_li1": {
+        "__class__": "f.cOM5",
+        "qJ": 636,
+        "jp": 150636,
+        "Wh0": 55,
+        "QA": 85,
+        "Ko0": 55,
+        "RT": 60,
+        "ug0": 50,
+        "Lx": 55,
+        "gb0": {
+          "enum_name": "BUG",
+          "enum_ordinal": 6
+        },
+        "XM": {
+          "enum_name": "FIRE",
+          "enum_ordinal": 10
+        },
+        "OU1": "f.JL1",
+        "fZ0": false,
+        "M01": 72,
+        "pc": [
+          0,
+          0,
+          0
+        ],
+        "kN": [],
+        "V2": 127,
+        "HG": "f.BD0",
+        "lPt6": "f.ev",
+        "cOm4": "f.ev",
+        "tS0": [
+          49,
+          0,
+          68
+        ],
+        "C20": 0,
+        "kh": 0,
+        "II": 1,
+        "CN1": -1,
+        "H60": 4,
+        "BV1": 11,
+        "FK": 288,
+        "ix1": "java.util.ArrayList",
+        "FC": "java.util.ArrayList",
+        "B41": [
+          0,
+          0,
+          142,
+          0,
+          0,
+          636
+        ],
+        "NuL": false,
+        "ex": false,
+        "ny0": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "Wv1": {
+          "enum_name": "-Empty-",
+          "enum_ordinal": 4
+        },
+        "St1": "java.util.HashSet",
+        "R71": "[[S"
+      },
+      "wrapper_au0": {
+        "__class__": "f.cOM5",
+        "qJ": 636,
+        "jp": 150636,
+        "Wh0": 55,
+        "QA": 85,
+        "Ko0": 55,
+        "RT": 60,
+        "ug0": 50,
+        "Lx": 55,
+        "gb0": {
+          "enum_name": "BUG",
+          "enum_ordinal": 6
+        },
+        "XM": {
+          "enum_name": "FIRE",
+          "enum_ordinal": 10
+        },
+        "OU1": "f.JL1",
+        "fZ0": false,
+        "M01": 72,
+        "pc": [
+          0,
+          0,
+          0
+        ],
+        "kN": [],
+        "V2": 127,
+        "HG": "f.BD0",
+        "lPt6": "f.ev",
+        "cOm4": "f.ev",
+        "tS0": [
+          49,
+          0,
+          68
+        ],
+        "C20": 0,
+        "kh": 0,
+        "II": 1,
+        "CN1": -1,
+        "H60": 4,
+        "BV1": 11,
+        "FK": 288,
+        "ix1": "java.util.ArrayList",
+        "FC": "java.util.ArrayList",
+        "B41": [
+          0,
+          0,
+          142,
+          0,
+          0,
+          636
+        ],
+        "NuL": false,
+        "ex": false,
+        "ny0": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "Wv1": {
+          "enum_name": "-Empty-",
+          "enum_ordinal": 4
+        },
+        "St1": "java.util.HashSet",
+        "R71": "[[S"
+      },
+      "wrapper_Jr": 0
+    },
+    "pokemon_data": {
+      "pokemon_od1": {
+        "__class__": "f.aUX",
+        "lK": 295269803
+      },
+      "pokemon_W6": {
+        "__class__": "f.uf1",
+        "G71": 0,
+        "tR1": 0
+      },
+      "pokemon_NL1": {
+        "__class__": "f.aUX",
+        "lK": 7374879
+      },
+      "pokemon_eZ": {
+        "__class__": "f.lr",
+        "bh1": 14,
+        "V50": 1,
+        "cT0": true,
+        "Fk0": false,
+        "Ht": false,
+        "AM1": false,
+        "Ru1": 14
+      },
+      "pokemon_Cf": 0,
+      "pokemon_zE": 636,
+      "pokemon_n81": 934187099,
+      "pokemon_Oa": {
+        "__class__": "f.aUX",
+        "lK": 7374879
+      },
+      "pokemon_Aq1": "CheapCyborg",
+      "pokemon_Mf1": "",
+      "pokemon_FL": 3,
+      "pokemon_k11": 0,
+      "pokemon_vA": 60,
+      "pokemon_di": 145,
+      "pokemon_N3": 0,
+      "pokemon_Uy1": -1,
+      "pokemon_qx1": 273681,
+      "pokemon_m10": 0,
+      "pokemon_sG0": 70,
+      "pokemon_u00": [
+        405,
+        36,
+        133,
+        38
+      ],
+      "pokemon_ir1": [
+        10,
+        20,
+        20,
+        15
+      ],
+      "pokemon_R11": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokemon_Q0": 0,
+      "pokemon_Dr": 0,
+      "pokemon_s61": 0,
+      "pokemon_LPT8": 0,
+      "pokemon_YH": 0,
+      "pokemon_TH": 30,
+      "pokemon_vN1": -1,
+      "pokemon_sg0": 2,
+      "pokemon_qV0": -1,
+      "pokemon_C40": 3,
+      "pokemon_uh": 0,
+      "pokemon_gW0": 519552495,
+      "pokemon_qS1": 0,
+      "pokemon_br0": 2097152,
+      "pokemon_N": 0,
+      "pokemon_cd0": 1650228119,
+      "pokemon_kb0": 0,
+      "pokemon_rG": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pokemon_pE0": {
+        "__class__": "f.Jo0",
+        "QP1": -1,
+        "Ie1": "f.NV1",
+        "l8": 3
+      },
+      "pokemon_r20": [],
+      "pokemon_ZG0": {
+        "__class__": "f.L9",
+        "D80": 24
+      },
+      "pokemon_Ez0": {
+        "__class__": "f.jO1",
+        "Ox0": 0,
+        "TR": false
+      },
+      "pokemon_BN0": {
+        "__class__": "f.aUX",
+        "lK": 0
+      }
+    }
+  }
+}

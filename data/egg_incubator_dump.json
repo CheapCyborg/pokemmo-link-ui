@@ -1,0 +1,102 @@
+{
+  "schema_version": 2,
+  "captured_at_ms": 1767669907005,
+  "source": {
+    "packet_class": "f.ep1",
+    "container_id": 14,
+    "container_type": "egg_incubator",
+    "capacity": 1
+  },
+  "pokemon": [
+    {
+      "slot": 0,
+      "box_id": null,
+      "box_slot": null,
+      "identity": {
+        "uuid": 295269803,
+        "species_id": 636,
+        "form_id": 0,
+        "nickname": "Species 636",
+        "ot_name": "CheapCyborg",
+        "personality_value": 934187099,
+        "is_shiny": false,
+        "is_gift": true,
+        "is_alpha": false,
+        "nature": "Quirky",
+        "gender": "Neutral",
+        "region_id": 0,
+        "catch_date": 1650228119,
+        "ball_id": 30,
+        "type_1": 6,
+        "type_2": 10,
+        "gender_ratio": 127,
+        "catch_rate": 0
+      },
+      "location": {
+        "container_type": "egg_incubator",
+        "container_id": 14,
+        "capacity": 1
+      },
+      "progression": {
+        "level": 60,
+        "xp": 273681,
+        "friendship": 70,
+        "ability_id": 49,
+        "held_item_id": 0,
+        "held_item_name": null,
+        "held_item_display_name": null
+      },
+      "battle": {
+        "status": null,
+        "hp": 145
+      },
+      "stats": {
+        "evs": {
+          "hp": 0,
+          "atk": 0,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 0
+        },
+        "ivs": {
+          "hp": 15,
+          "atk": 15,
+          "def": 15,
+          "spa": 15,
+          "spd": 15,
+          "spe": 15
+        },
+        "base": {
+          "hp": 55,
+          "atk": 85,
+          "def": 55,
+          "spa": 50,
+          "spd": 55,
+          "spe": 60
+        }
+      },
+      "moves": {
+        "moves": [
+          {
+            "move_id": 405,
+            "pp": 10
+          },
+          {
+            "move_id": 36,
+            "pp": 20
+          },
+          {
+            "move_id": 133,
+            "pp": 20
+          },
+          {
+            "move_id": 38,
+            "pp": 15
+          }
+        ]
+      },
+      "pokeapi_override": null
+    }
+  ]
+}
