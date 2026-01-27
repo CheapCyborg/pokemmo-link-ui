@@ -8,19 +8,16 @@ import { usePokemonData } from '@/utils/hooks/usePokemonData';
 import { useEnrichPokemon } from '@/utils/hooks/useEnrichPokemon';
 import { usePokemonModal } from '@/utils/hooks/usePokemonModal';
 import { getBoxDisplayName, getSortedBoxIds, groupPokemonByBox } from '@/utils/pokemon/storage';
-import { Box } from 'lucide-react';
+import { Box, CreditCard, Grid3x3, LayoutGrid } from 'lucide-react';
 import { VirtuosoGrid } from 'react-virtuoso';
 import { PC_BOX_IDS } from '@/utils/constants';
 import { useMemo, useState } from 'react';
 
-type PcBoxViewProps = {
-  viewMode?: 'normal' | 'compact' | 'dense';
-};
-
-export function PcBoxView({ viewMode = 'normal' }: PcBoxViewProps) {
+export function PcBoxView() {
   const { data: rawData, isLoading: isRawLoading, refetch, error } = usePokemonData('pc_boxes');
   const [activeBoxId, setActiveBoxId] = useState<BoxId>(PC_BOX_IDS.STANDARD(1) as BoxId);
   const { state: modalState, actions: modalActions } = usePokemonModal();
+  const [viewMode, setViewMode] = useState<'normal' | 'compact' | 'dense'>('normal');
 
   // Group raw pokemon by box
   const { boxMap, availableBoxes } = useMemo(() => {
@@ -79,7 +76,6 @@ export function PcBoxView({ viewMode = 'normal' }: PcBoxViewProps) {
 
     return (
       <div className="flex min-h-[60vh] flex-col gap-4">
-
         {/* Grid */}
         <div className="">
           <VirtuosoGrid
@@ -141,29 +137,72 @@ export function PcBoxView({ viewMode = 'normal' }: PcBoxViewProps) {
         >
           Refresh
         </button>
+
       </div>
       {/* Box Selector */}
-      {availableBoxes.length > 0 && (
-        <div className="flex gap-2 overflow-x-auto pb-2">
-          {availableBoxes.map((boxId) => {
-            const displayName = getBoxDisplayName(boxId);
-            const isActive = activeBoxId === boxId;
-            const activeClass = 'bg-indigo-600 text-white shadow-sm';
-            const inactiveClass = 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700';
+      <div className="flex items-start gap-2 pb-5">
+        <div className="flex flex-1 items-center gap-2 overflow-x-auto pb-2">
+          {availableBoxes.length > 0 && (
+            availableBoxes.map((boxId) => {
+              const displayName = getBoxDisplayName(boxId);
+              const isActive = activeBoxId === boxId;
+              const activeClass = 'bg-indigo-600 text-white shadow-sm';
+              const inactiveClass = 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700';
 
-            return (
-              <button
-                type="button"
-                key={boxId}
-                onClick={() => setActiveBoxId(boxId)}
-                className={`cursor-pointer rounded-lg px-3 py-1.5 text-xs font-bold whitespace-nowrap transition-colors ${isActive ? activeClass : inactiveClass}`}
-              >
-                {displayName}
-              </button>
-            );
-          })}
+              return (
+                <button
+                  type="button"
+                  key={boxId}
+                  onClick={() => setActiveBoxId(boxId)}
+                  className={`cursor-pointer rounded-lg px-3 py-1.5 text-xs font-bold whitespace-nowrap transition-colors ${isActive ? activeClass : inactiveClass}`}
+                >
+                  {displayName}
+                </button>
+              );
+            })
+          )}
         </div>
-      )}
+
+        {/* View Controls */}
+        <div className="flex h-full flex-none items-center gap-1 pb-2">
+          <button
+            type="button"
+            onClick={() => setViewMode('normal')}
+            className={`rounded-md p-1 transition-colors ${
+              viewMode === 'normal'
+                ? 'bg-white text-indigo-600 shadow-sm dark:bg-slate-700 dark:text-indigo-400'
+                : 'text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300'
+            }`}
+            title="Normal View"
+          >
+            <LayoutGrid size={16} />
+          </button>
+          <button
+            type="button"
+            onClick={() => setViewMode('dense')}
+            className={`rounded-md p-1 transition-colors ${
+              viewMode === 'dense'
+                ? 'bg-white text-indigo-600 shadow-sm dark:bg-slate-700 dark:text-indigo-400'
+                : 'text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300'
+            }`}
+            title="Dense View"
+          >
+            <CreditCard size={16} />
+          </button>
+          <button
+            type="button"
+            onClick={() => setViewMode('compact')}
+            className={`rounded-md p-1 transition-colors ${
+              viewMode === 'compact'
+                ? 'bg-white text-indigo-600 shadow-sm dark:bg-slate-700 dark:text-indigo-400'
+                : 'text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300'
+            }`}
+            title="Compact View"
+          >
+            <Grid3x3 size={16} />
+          </button>
+        </div>
+      </div>
 
       {renderContent()}
 

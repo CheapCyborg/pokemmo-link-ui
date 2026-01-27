@@ -15,7 +15,7 @@ export default function UserProfilePage() {
         </Link>
       </div>
       <UserProfile
-        path="/dashboard/user-profile"
+        path="/user-profile"
         appearance={{
           elements: {
             rootBox: 'w-full max-w-4xl',
